@@ -35,7 +35,7 @@ export default function Dashboard() {
 
       const formData = new FormData();
       formData.append("image", image);
-      formData.append("prompt",prompt)
+      formData.append("prompt", prompt);
 
       const res = await fetch("http://localhost:3000/images/upload", {
         method: "POST",
@@ -93,20 +93,18 @@ export default function Dashboard() {
             )}
           </label>
 
-            <div className="mb-4">
-  <label className="block text-sm font-medium text-gray-600 mb-1">
-    Caption style (optional)
-  </label>
-  <input
-    type="text"
-    value={prompt}
-    onChange={(e) => setPrompt(e.target.value)}
-    placeholder="Eg: Funny Instagram caption with emojis"
-    className="w-full border rounded-lg px-3 py-2 outline-none focus:ring-2 focus:ring-violet-500"
-  />
-</div>
-
-
+          <div className="mb-4">
+            <label className="block text-sm font-medium text-gray-600 mb-1">
+              Caption style (optional)
+            </label>
+            <input
+              type="text"
+              value={prompt}
+              onChange={(e) => setPrompt(e.target.value)}
+              placeholder="Eg: Funny Instagram caption with emojis"
+              className="w-full border rounded-lg px-3 py-2 outline-none focus:ring-2 focus:ring-violet-500"
+            />
+          </div>
 
           <button
             onClick={uploadImage}
@@ -123,7 +121,7 @@ export default function Dashboard() {
         </div>
 
         {/* Result */}
-        {/* Result - Instagram Style */}
+
         <div className="bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden">
           {/* Header */}
           <div className="flex items-center gap-3 px-4 py-3">
